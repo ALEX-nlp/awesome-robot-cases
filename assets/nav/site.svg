@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="38" viewBox="0 0 166 38">
+<title>bolerobotics.org</title>
+<style>text{fill:#29334d;font:600 14px -apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,PingFang SC,sans-serif}g{stroke:#405bd6}.site{fill:#203ad9}.white{fill:white}.glyph{stroke:white}@media(prefers-color-scheme:dark){text{fill:#e6ebf6}g{stroke:#95aaff}.site{fill:#3658e5}}</style>
+<rect class="site" width="166" height="38" rx="10"/>
+<g class="glyph" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" transform="translate(14 10) scale(0.75)"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g>
+<text x="39" y="24" class="white">bolerobotics.org</text>
+</svg>

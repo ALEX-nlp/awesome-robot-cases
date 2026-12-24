@@ -1,0 +1,28 @@
+name: Share a case / 分享案例
+description: Share a robot demo with a public link. 提交机器人演示的公开链接。
+title: "[Case] Robot demo / 机器人演示"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We review each submission manually. The main collection features real robots only.
+        每条投稿都由人工审核，主库仅收录真机演示。
+
+        Please omit private information and attachments. 请勿填写隐私信息或上传附件。
+
+        No public link? / 暂无公开链接？ [contact@bolerobotics.org](mailto:contact@bolerobotics.org)
+  - type: input
+    id: source
+    attributes:
+      label: Demo URL / 演示链接
+      description: Paste the creator’s public HTTPS link. 请粘贴原作者公开的 HTTPS 链接。
+      placeholder: https://example.org/demo
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Short description (optional) / 简单描述（选填）
+      placeholder: "00:11 · The robot opens a padlock / 机器人打开挂锁"
+    validations:
+      required: false

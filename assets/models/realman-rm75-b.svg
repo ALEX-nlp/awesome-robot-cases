@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="198" viewBox="0 0 248 198" role="img" aria-labelledby="name">
+<title id="name">RealMan RM75-B · 2 demos</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,PingFang SC,sans-serif;font-size:12px;font-weight:500;fill:#596781}
+.panel{fill:#fff;stroke:#dce3ef}.stage{fill:#f3f6fb}.setup{font-size:11px;fill:#485672}
+.name{font-size:16px;font-weight:650;fill:#131b2d}.accent{fill:#2454dd;font-weight:600}.arrow{stroke:#2454dd}
+@media(prefers-color-scheme:dark){
+.panel{fill:#141c29;stroke:#344258}.stage{fill:#d6dfed}.name{fill:#f0f4fb}
+text{fill:#adbad2}.accent{fill:#95b5ff}.arrow{stroke:#95b5ff}}
+</style>
+<defs><pattern id="grid" width="13" height="13" patternUnits="userSpaceOnUse">
+<circle cx="6" cy="6" r=".75" fill="#788daa" opacity=".25"/></pattern></defs>
+<rect class="panel" x="3.5" y="3.5" width="241" height="191" rx="14"/>
+<rect class="stage" x="11" y="11" width="226" height="116" rx="9"/>
+<rect x="11" y="11" width="226" height="116" rx="9" fill="url(#grid)"/>
+<text x="124" y="73" text-anchor="middle" class="setup">No image available</text>
+<text x="19" y="153" class="name">RealMan RM75-B</text>
+<path class="arrow" d="M213 147h13m-5-5 5 5-5 5" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="19" y="177" class="accent">2 demos</text>
+<text x="228" y="177" text-anchor="end"></text>
+</svg>
