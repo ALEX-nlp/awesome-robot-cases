@@ -3,11 +3,11 @@
 ## 机械臂图鉴 <sub>17 款</sub>
 
 <p align="center">
-<a href="arms/i2rt-yam.zh-CN.md"><img src="assets/models/i2rt-yam.zh-CN.svg" width="248" alt="I2RT YAM · 49 条案例 · 三维模型"></a>
-<a href="arms/franka-fr3.zh-CN.md"><img src="assets/models/franka-fr3.zh-CN.svg" width="248" alt="Franka FR3 · 28 条案例 · 三维模型"></a>
+<a href="arms/i2rt-yam.zh-CN.md"><img src="assets/models/i2rt-yam.zh-CN.svg" width="248" alt="I2RT YAM · 57 条案例 · 三维模型"></a>
+<a href="arms/franka-fr3.zh-CN.md"><img src="assets/models/franka-fr3.zh-CN.svg" width="248" alt="Franka FR3 · 30 条案例 · 三维模型"></a>
 <a href="arms/franka-panda.zh-CN.md"><img src="assets/models/franka-panda.zh-CN.svg" width="248" alt="Franka Panda · 26 条案例 · 三维模型"></a>
 <a href="arms/agilex-piper.zh-CN.md"><img src="assets/models/agilex-piper.zh-CN.svg" width="248" alt="AgileX PiPER · 15 条案例 · 三维模型"></a>
-<a href="arms/so-101.zh-CN.md"><img src="assets/models/so-101.zh-CN.svg" width="248" alt="SO-101 · 11 条案例 · 三维模型"></a>
+<a href="arms/so-101.zh-CN.md"><img src="assets/models/so-101.zh-CN.svg" width="248" alt="SO-101 · 13 条案例 · 三维模型"></a>
 <a href="arms/ur5.zh-CN.md"><img src="assets/models/ur5.zh-CN.svg" width="248" alt="UR5 · 10 条案例 · 三维模型"></a>
 <a href="arms/widowx-250-6dof.zh-CN.md"><img src="assets/models/widowx-250-6dof.zh-CN.svg" width="248" alt="WidowX 250 6DOF · 8 条案例 · 三维模型"></a>
 <a href="arms/ufactory-xarm-7.zh-CN.md"><img src="assets/models/ufactory-xarm-7.zh-CN.svg" width="248" alt="UFactory xArm 7 · 5 条案例 · 三维模型"></a>

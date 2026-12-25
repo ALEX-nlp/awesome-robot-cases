@@ -3,11 +3,11 @@
 ## Robot arms <sub>17 models</sub>
 
 <p align="center">
-<a href="arms/i2rt-yam.md"><img src="assets/models/i2rt-yam.svg" width="248" alt="I2RT YAM · 49 demos · 3D model"></a>
-<a href="arms/franka-fr3.md"><img src="assets/models/franka-fr3.svg" width="248" alt="Franka FR3 · 28 demos · 3D model"></a>
+<a href="arms/i2rt-yam.md"><img src="assets/models/i2rt-yam.svg" width="248" alt="I2RT YAM · 57 demos · 3D model"></a>
+<a href="arms/franka-fr3.md"><img src="assets/models/franka-fr3.svg" width="248" alt="Franka FR3 · 30 demos · 3D model"></a>
 <a href="arms/franka-panda.md"><img src="assets/models/franka-panda.svg" width="248" alt="Franka Panda · 26 demos · 3D model"></a>
 <a href="arms/agilex-piper.md"><img src="assets/models/agilex-piper.svg" width="248" alt="AgileX PiPER · 15 demos · 3D model"></a>
-<a href="arms/so-101.md"><img src="assets/models/so-101.svg" width="248" alt="SO-101 · 11 demos · 3D model"></a>
+<a href="arms/so-101.md"><img src="assets/models/so-101.svg" width="248" alt="SO-101 · 13 demos · 3D model"></a>
 <a href="arms/ur5.md"><img src="assets/models/ur5.svg" width="248" alt="UR5 · 10 demos · 3D model"></a>
 <a href="arms/widowx-250-6dof.md"><img src="assets/models/widowx-250-6dof.svg" width="248" alt="WidowX 250 6DOF · 8 demos · 3D model"></a>
 <a href="arms/ufactory-xarm-7.md"><img src="assets/models/ufactory-xarm-7.svg" width="248" alt="UFactory xArm 7 · 5 demos · 3D model"></a>
