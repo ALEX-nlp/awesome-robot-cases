@@ -5,37 +5,35 @@
 
 <p align="center"><strong>Witness intelligence enter the physical world.</strong></p>
 
-<p align="center"><a href="https://bolerobotics.org/awesome-robot-cases/"><img src="assets/nav/site.svg" alt="bolerobotics.org"></a> <a href="CONTRIBUTING.md"><img src="assets/nav/share.svg" alt="Submit"></a> <a href="README.zh-CN.md"><img src="assets/nav/locale.svg" alt="中文"></a> <a href="gallery/01.md"><img src="assets/collection.svg" alt="429 cases"></a> <a href="ARMS.md"><img src="assets/arms.svg" alt="17 arm models"></a> <a href="LICENSE"><img src="assets/nav/license.svg" alt="MIT License"></a></p>
+<p align="center"><a href="https://bolerobotics.org/awesome-robot-cases/"><img src="assets/nav/site.svg" alt="bolerobotics.org"></a> <a href="CONTRIBUTING.md"><img src="assets/nav/share.svg" alt="Submit"></a> <a href="README.zh-CN.md"><img src="assets/nav/locale.svg" alt="中文"></a> <a href="gallery/01.md"><img src="assets/collection.svg" alt="432 cases"></a> <a href="ARMS.md"><img src="assets/arms.svg" alt="17 arm models"></a> <a href="LICENSE"><img src="assets/nav/license.svg" alt="MIT License"></a></p>
 
-## Recently added · 4 cases
+## Recently added · 3 cases
 
-<img src="assets/nav/clock.svg" align="absmiddle" alt=""> Updated <relative-time lang="en" datetime="2026-12-26T03:37:52Z" title="2026-12-26 11:37 (UTC+8)">2026-12-26 11:37 (UTC+8)</relative-time>
+<img src="assets/nav/clock.svg" align="absmiddle" alt=""> Updated <relative-time lang="en" datetime="2026-12-27T01:07:40Z" title="2026-12-27 09:07 (UTC+8)">2026-12-27 09:07 (UTC+8)</relative-time>
 
 <p align="center">
-<a href="https://www.rednote.com/discovery/item/6aba1b0b000000001403168c"><img src="assets/cards/auto-aede259da28d13d11194.svg" width="396" loading="lazy" alt="Lift a slender pin from a gray holder and align it with a green socket · SO-101 · Project · Assembly"></a>
-<a href="https://phail.ai/episode/d5628feb94"><img src="assets/cards/auto-2c1d543fe35a2524b9a4.svg" width="396" loading="lazy" alt="Move a checkered towel onto a red tray · Franka FR3 · Claude Opus 5.6 · Benchmark · Tool use"></a>
-<a href="https://www.xiaohongshu.com/explore/6b2263ef0000000016008a9e"><img src="assets/cards/sky-so101-red-cube.svg" width="396" loading="lazy" alt="Move the gripper toward a red block through a control interface · SO-101 · Community · Interaction"></a>
-<a href="https://www.rednote.com/discovery/item/6abe443b000000001802815a"><img src="assets/cards/auto-f46d430540c49b92c815.svg" width="396" loading="lazy" alt="Pick up an upright battery and move it toward a charging dock · SO-101 · SmolVLA · Community · Assembly"></a>
+<a href="https://phail.ai/episode/99412dd591"><img src="assets/cards/auto-6a276af321e7eaa54615.svg" width="396" loading="lazy" alt="Pick up a checkered towel and move it onto a red plate · Franka FR3 · Claude Opus 5.6 · Benchmark · Tool use"></a>
+<a href="https://x.com/RoboColosseum/status/2132864811751047595"><img src="assets/cards/auto-6533521bfc652238f8f1.svg" width="396" loading="lazy" alt="GPT-6.3 Astra moves a gray plush toy from a bin onto a bed · Benchmark · Pick &amp; place"></a>
+<a href="https://www.xiaohongshu.com/explore/6b238e02000000000f03056f"><img src="assets/cards/sky-qbot-soda.svg" width="396" loading="lazy" alt="Humanoid robot raises its gripper toward an orange drink bottle · Community · Pick &amp; place"></a>
 </p>
 
 <details>
 <summary>Case details and robot models</summary>
 
 <table>
-<tr><td><img src="assets/cases/auto-aede259da28d13d11194.jpg" width="68" loading="lazy" alt="Cover"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=auto-aede259da28d13d11194">Lift a slender pin from a gray holder and align it with a green socket ↗</a><br><a href="arms/so-101.md"><img src="assets/robots/robotstudio_so101.png" height="24" alt=""> SO-101</a></td></tr>
-<tr><td><img src="assets/cases/auto-2c1d543fe35a2524b9a4.jpg" width="68" loading="lazy" alt="Cover"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=auto-2c1d543fe35a2524b9a4">Move a checkered towel onto a red tray ↗</a><br><a href="arms/franka-fr3.md"><img src="assets/robots/franka_fr3.png" height="24" alt=""> Franka FR3</a> · Claude Opus 5.6<br><a href="https://phail.ai/episode/d5628feb94">Demo ↗</a> · 30.573–129.239 s</td></tr>
-<tr><td><img src="assets/cases/sky-so101-red-cube.jpg" width="68" loading="lazy" alt="Cover"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=sky-so101-red-cube">Move the gripper toward a red block through a control interface ↗</a><br><a href="arms/so-101.md"><img src="assets/robots/robotstudio_so101.png" height="24" alt=""> SO-101</a><br><a href="https://www.xiaohongshu.com/explore/6b2263ef0000000016008a9e">Demo ↗</a> · 1.558–6.243 s</td></tr>
-<tr><td><img src="assets/cases/auto-f46d430540c49b92c815.jpg" width="68" loading="lazy" alt="Cover"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=auto-f46d430540c49b92c815">Pick up an upright battery and move it toward a charging dock ↗</a><br><a href="arms/so-101.md"><img src="assets/robots/robotstudio_so101.png" height="24" alt=""> SO-101</a> · SmolVLA<br><a href="https://www.rednote.com/discovery/item/6abe443b000000001802815a">Demo ↗</a> · 0.562–5.307 s</td></tr>
+<tr><td><img src="assets/cases/auto-6a276af321e7eaa54615.jpg" width="68" loading="lazy" alt="Cover"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=auto-6a276af321e7eaa54615">Pick up a checkered towel and move it onto a red plate ↗</a><br><a href="arms/franka-fr3.md"><img src="assets/robots/franka_fr3.png" height="24" alt=""> Franka FR3</a> · Claude Opus 5.6<br><a href="https://phail.ai/episode/99412dd591">Demo ↗</a> · 40.971–173.197 s，Use the towel to wipe the plate</td></tr>
+<tr><td><img src="assets/cases/auto-6533521bfc652238f8f1.jpg" width="68" loading="lazy" alt="Cover"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=auto-6533521bfc652238f8f1">GPT-6.3 Astra moves a gray plush toy from a bin onto a bed ↗</a><br><a href="https://x.com/RoboColosseum/status/2132864811751047595">Demo ↗</a> · 11.2 s</td></tr>
+<tr><td><img src="assets/cases/sky-qbot-soda.jpg" width="68" loading="lazy" alt="Cover"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=sky-qbot-soda">Humanoid robot raises its gripper toward an orange drink bottle ↗</a><br><a href="https://www.xiaohongshu.com/explore/6b238e02000000000f03056f">Demo ↗</a> · 1.484–5.595 s</td></tr>
 </table>
 
 </details>
 
 
-<p align="center"><a href="gallery/01.md"><strong>Browse all 429 cases →</strong></a></p>
+<p align="center"><a href="gallery/01.md"><strong>Browse all 432 cases →</strong></a></p>
 
 <picture>
   <source media="(max-width: 720px)" srcset="assets/additions-small.svg">
-  <img width="100%" src="assets/additions.svg" alt="52 new cases in the last 7 updates">
+  <img width="100%" src="assets/additions.svg" alt="48 new cases in the last 7 updates">
 </picture>
 
 <p align="center">
