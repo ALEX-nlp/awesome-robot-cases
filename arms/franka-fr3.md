@@ -1,8 +1,9 @@
 [← Robot arms](../ARMS.md) · [Home](../README.md) · [中文](franka-fr3.zh-CN.md)
 
-## Franka FR3 <sub>32 demos</sub>
+## Franka FR3 <sub>33 demos</sub>
 
 <p align="center">
+<a href="https://phail.ai/episode/c9cc265e1b"><img src="../assets/cards/auto-841d1d0948046987b099.svg" width="396" loading="lazy" alt="Wiping a red plate with a checkered towel · Franka FR3 · NVIDIA Cosmos3 Nano · Benchmark · Tool use"></a>
 <a href="https://phail.ai/episode/99412dd591"><img src="../assets/cards/auto-6a276af321e7eaa54615.svg" width="396" loading="lazy" alt="Pick up a checkered towel and move it onto a red plate · Franka FR3 · Claude Opus 5.6 · Benchmark · Tool use"></a>
 <a href="https://zzzyzh.github.io/reopd.github.io/#task-unscrew-bottle-cap"><img src="../assets/cards/reopd-unscrew.svg" width="396" loading="lazy" alt="Unscrew a bottle cap · Franka FR3 × 2 · Research · Open &amp; close"></a>
 <a href="https://dagroup-pku.github.io/PyRUA-Lean/coder/#real-demos"><img src="../assets/cards/auto-7188448ded4fec6fd060.svg" width="396" loading="lazy" alt="Find the pictured turtle in a pile of plush toys · Franka FR3 × 2 · Research · Pick &amp; place"></a>
@@ -41,6 +42,7 @@
 <summary>Case details and robot models</summary>
 
 <table>
+<tr><td><img src="../assets/cases/auto-841d1d0948046987b099.jpg" width="68" loading="lazy" alt="Cover"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=auto-841d1d0948046987b099">Wiping a red plate with a checkered towel ↗</a><br><a href="../ARMS.md"><img src="../assets/robots/franka_fr3.png" height="24" alt=""> Franka FR3</a> · NVIDIA Cosmos3 Nano<br><a href="https://phail.ai/episode/c9cc265e1b">Demo ↗</a> · 15.525–65.627 s</td></tr>
 <tr><td><img src="../assets/cases/auto-6a276af321e7eaa54615.jpg" width="68" loading="lazy" alt="Cover"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=auto-6a276af321e7eaa54615">Pick up a checkered towel and move it onto a red plate ↗</a><br><a href="../ARMS.md"><img src="../assets/robots/franka_fr3.png" height="24" alt=""> Franka FR3</a> · Claude Opus 5.6<br><a href="https://phail.ai/episode/99412dd591">Demo ↗</a> · 40.971–173.197 s，Use the towel to wipe the plate</td></tr>
 <tr><td><img src="../assets/cases/reopd-unscrew.jpg" width="68" loading="lazy" alt="Cover"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=reopd-unscrew">Unscrew a bottle cap ↗</a><br><a href="../ARMS.md"><img src="../assets/robots/franka_fr3.png" height="24" alt=""> Franka FR3 × 2</a><br><a href="https://zzzyzh.github.io/reopd.github.io/#task-unscrew-bottle-cap">Demo ↗</a> · Real-<wbr>world demos · Twist a cap</td></tr>
 <tr><td><img src="../assets/cases/auto-7188448ded4fec6fd060.jpg" width="68" loading="lazy" alt="Cover"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=auto-7188448ded4fec6fd060">Find the pictured turtle in a pile of plush toys ↗</a><br><a href="../ARMS.md"><img src="../assets/robots/franka_fr3.png" height="24" alt=""> Franka FR3 × 2</a><br><a href="https://dagroup-pku.github.io/PyRUA-Lean/coder/#real-demos">Demo ↗</a> · Figure 10 · Clutter Search · Find the pictured turtle in a pile of plush toys · 172.6 s</td></tr>

@@ -1,8 +1,9 @@
 [← 机械臂图鉴](../ARMS.zh-CN.md) · [首页](../README.zh-CN.md) · [English](franka-fr3.md)
 
-## Franka FR3 <sub>32 条案例</sub>
+## Franka FR3 <sub>33 条案例</sub>
 
 <p align="center">
+<a href="https://phail.ai/episode/c9cc265e1b"><img src="../assets/cards/auto-841d1d0948046987b099.zh-CN.svg" width="396" loading="lazy" alt="夹住格纹毛巾擦拭红色餐盘 · Franka FR3 · NVIDIA Cosmos3 Nano · 评测 · 工具使用"></a>
 <a href="https://phail.ai/episode/99412dd591"><img src="../assets/cards/auto-6a276af321e7eaa54615.zh-CN.svg" width="396" loading="lazy" alt="夹起格纹毛巾并移到红色餐盘上 · Franka FR3 · Claude Opus 5.6 · 评测 · 工具使用"></a>
 <a href="https://zzzyzh.github.io/reopd.github.io/#task-unscrew-bottle-cap"><img src="../assets/cards/reopd-unscrew.zh-CN.svg" width="396" loading="lazy" alt="拧开瓶盖 · Franka Research 3 双臂 · 论文 · 开合操作"></a>
 <a href="https://dagroup-pku.github.io/PyRUA-Lean/coder/#real-demos"><img src="../assets/cards/auto-7188448ded4fec6fd060.zh-CN.svg" width="396" loading="lazy" alt="从毛绒玩具堆里找出图片中的海龟 · Franka Research 3 双臂 · 论文 · 抓取放置"></a>
@@ -41,6 +42,7 @@
 <summary>案例详情与机器人型号</summary>
 
 <table>
+<tr><td><img src="../assets/cases/auto-841d1d0948046987b099.jpg" width="68" loading="lazy" alt="封面"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=auto-841d1d0948046987b099">夹住格纹毛巾擦拭红色餐盘 ↗</a><br><a href="../ARMS.zh-CN.md"><img src="../assets/robots/franka_fr3.png" height="24" alt=""> Franka FR3</a> · NVIDIA Cosmos3 Nano<br><a href="https://phail.ai/episode/c9cc265e1b">原演示 ↗</a> · 15.525–65.627 秒</td></tr>
 <tr><td><img src="../assets/cases/auto-6a276af321e7eaa54615.jpg" width="68" loading="lazy" alt="封面"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=auto-6a276af321e7eaa54615">夹起格纹毛巾并移到红色餐盘上 ↗</a><br><a href="../ARMS.zh-CN.md"><img src="../assets/robots/franka_fr3.png" height="24" alt=""> Franka FR3</a> · Claude Opus 5.6<br><a href="https://phail.ai/episode/99412dd591">原演示 ↗</a> · 40.971–173.197 秒，Use the towel to wipe the plate</td></tr>
 <tr><td><img src="../assets/cases/reopd-unscrew.jpg" width="68" loading="lazy" alt="封面"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=reopd-unscrew">拧开瓶盖 ↗</a><br><a href="../ARMS.zh-CN.md"><img src="../assets/robots/franka_fr3.png" height="24" alt=""> Franka Research 3 双臂</a><br><a href="https://zzzyzh.github.io/reopd.github.io/#task-unscrew-bottle-cap">原演示 ↗</a> · 真机区 · 拧盖</td></tr>
 <tr><td><img src="../assets/cases/auto-7188448ded4fec6fd060.jpg" width="68" loading="lazy" alt="封面"></td><td><a href="https://bolerobotics.org/awesome-robot-cases/?case=auto-7188448ded4fec6fd060">从毛绒玩具堆里找出图片中的海龟 ↗</a><br><a href="../ARMS.zh-CN.md"><img src="../assets/robots/franka_fr3.png" height="24" alt=""> Franka Research 3 双臂</a><br><a href="https://dagroup-pku.github.io/PyRUA-Lean/coder/#real-demos">原演示 ↗</a> · Figure 10 · Clutter Search · Find the pictured turtle in a pile of plush toys · 172.6 s</td></tr>
