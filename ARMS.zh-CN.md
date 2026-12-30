@@ -3,8 +3,8 @@
 ## 机械臂图鉴 <sub>17 款</sub>
 
 <p align="center">
-<a href="arms/i2rt-yam.zh-CN.md"><img src="assets/models/i2rt-yam.zh-CN.svg" width="248" alt="I2RT YAM · 63 条案例 · 三维模型"></a>
-<a href="arms/franka-fr3.zh-CN.md"><img src="assets/models/franka-fr3.zh-CN.svg" width="248" alt="Franka FR3 · 34 条案例 · 三维模型"></a>
+<a href="arms/i2rt-yam.zh-CN.md"><img src="assets/models/i2rt-yam.zh-CN.svg" width="248" alt="I2RT YAM · 64 条案例 · 三维模型"></a>
+<a href="arms/franka-fr3.zh-CN.md"><img src="assets/models/franka-fr3.zh-CN.svg" width="248" alt="Franka FR3 · 35 条案例 · 三维模型"></a>
 <a href="arms/franka-panda.zh-CN.md"><img src="assets/models/franka-panda.zh-CN.svg" width="248" alt="Franka Panda · 26 条案例 · 三维模型"></a>
 <a href="arms/so-101.zh-CN.md"><img src="assets/models/so-101.zh-CN.svg" width="248" alt="SO-101 · 19 条案例 · 三维模型"></a>
 <a href="arms/agilex-piper.zh-CN.md"><img src="assets/models/agilex-piper.zh-CN.svg" width="248" alt="AgileX PiPER · 15 条案例 · 三维模型"></a>
