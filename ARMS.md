@@ -3,8 +3,8 @@
 ## Robot arms <sub>17 models</sub>
 
 <p align="center">
-<a href="arms/i2rt-yam.md"><img src="assets/models/i2rt-yam.svg" width="248" alt="I2RT YAM · 64 demos · 3D model"></a>
-<a href="arms/franka-fr3.md"><img src="assets/models/franka-fr3.svg" width="248" alt="Franka FR3 · 35 demos · 3D model"></a>
+<a href="arms/i2rt-yam.md"><img src="assets/models/i2rt-yam.svg" width="248" alt="I2RT YAM · 65 demos · 3D model"></a>
+<a href="arms/franka-fr3.md"><img src="assets/models/franka-fr3.svg" width="248" alt="Franka FR3 · 36 demos · 3D model"></a>
 <a href="arms/franka-panda.md"><img src="assets/models/franka-panda.svg" width="248" alt="Franka Panda · 26 demos · 3D model"></a>
 <a href="arms/so-101.md"><img src="assets/models/so-101.svg" width="248" alt="SO-101 · 19 demos · 3D model"></a>
 <a href="arms/agilex-piper.md"><img src="assets/models/agilex-piper.svg" width="248" alt="AgileX PiPER · 15 demos · 3D model"></a>
