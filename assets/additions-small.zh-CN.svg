@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="504" height="200" viewBox="0 0 504 200" role="img" aria-labelledby="name series">
-<title id="name">最近 7 次收录，共新增 35 条真机演示</title><desc id="series">2026-12-31 16:41 +18 · 2026-12-31 09:06 +2 · 2026-12-30 09:06 +2 · 2026-12-29 09:06 +3 · 2026-12-28 09:07 +3 · 2026-12-27 09:07 +3 · 2026-12-26 11:37 +4 · UTC+8</desc>
+<title id="name">最近 7 次收录，共新增 32 条真机演示</title><desc id="series">2027-01-01 09:08 +1 · 2026-12-31 16:41 +18 · 2026-12-31 09:06 +2 · 2026-12-30 09:06 +2 · 2026-12-29 09:06 +3 · 2026-12-28 09:07 +3 · 2026-12-27 09:07 +3 · UTC+8</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,PingFang SC,sans-serif;font-variant-numeric:tabular-nums;fill:#17213d}.muted{fill:#5a6981}.active{fill:#2445d9}.off{fill:#e5eaf2}.rule{stroke:#e2e7f0}.ink{stop-color:#395bf0}.soft{stop-color:#8fa8e4}@media(prefers-color-scheme:dark){text{fill:#edf2ff}.muted{fill:#adbbd1}.active{fill:#94b4ff}.off{fill:#303b50}.rule{stroke:#344157}.ink{stop-color:#94b5ff}.soft{stop-color:#637ebc}}</style><defs><linearGradient id="tile"><stop class="ink"/></linearGradient><linearGradient id="older"><stop class="soft"/></linearGradient></defs>
-<text x="10" y="39" text-anchor="start" class="" font-size="34" font-weight="680">35</text>
+<text x="10" y="39" text-anchor="start" class="" font-size="34" font-weight="680">32</text>
 <text x="60.48" y="39" text-anchor="start" class="" font-size="20" font-weight="600">条首次收录</text>
 <text x="494" y="39" text-anchor="end" class="muted" font-size="18" font-weight="500">最近 7 次更新 · UTC+8</text>
 <path d="M10 57H494" class="rule"/>
-<text x="36" y="127" text-anchor="middle" class="active" font-size="23" font-weight="650">+18</text>
-<rect x="8.28" y="144" width="55.44" height="8" rx="4" class="off"/><rect x="8.28" y="144" width="55.44" height="8" rx="4" fill="url(#tile)"/>
-<text x="36" y="182" text-anchor="middle" class="muted" font-size="18" font-weight="500">16:41</text>
-<path class="rule" d="M8.28 84H36M108 84H135.72"/>
-<text x="72" y="89" text-anchor="middle" class="muted" font-size="17" font-weight="560">12/31</text>
-<text x="108" y="127" text-anchor="middle" class="" font-size="23" font-weight="650">+2</text>
-<rect x="80.28" y="144" width="55.44" height="8" rx="4" class="off"/><rect x="80.28" y="144" width="6.16" height="8" rx="4" fill="url(#older)"/>
-<text x="108" y="182" text-anchor="middle" class="muted" font-size="18" font-weight="500">09:06</text>
-<text x="180" y="89" text-anchor="middle" class="muted" font-size="17" font-weight="560">12/30</text>
+<text x="36" y="89" text-anchor="middle" class="muted" font-size="17" font-weight="560">01/01</text>
+<text x="36" y="127" text-anchor="middle" class="active" font-size="23" font-weight="650">+1</text>
+<rect x="8.28" y="144" width="55.44" height="8" rx="4" class="off"/><rect x="8.28" y="144" width="3.08" height="8" rx="4" fill="url(#tile)"/>
+<text x="36" y="182" text-anchor="middle" class="muted" font-size="18" font-weight="500">09:08</text>
+<text x="108" y="127" text-anchor="middle" class="" font-size="23" font-weight="650">+18</text>
+<rect x="80.28" y="144" width="55.44" height="8" rx="4" class="off"/><rect x="80.28" y="144" width="55.44" height="8" rx="4" fill="url(#older)"/>
+<text x="108" y="182" text-anchor="middle" class="muted" font-size="18" font-weight="500">16:41</text>
+<path class="rule" d="M80.28 84H108M180 84H207.72"/>
+<text x="144" y="89" text-anchor="middle" class="muted" font-size="17" font-weight="560">12/31</text>
 <text x="180" y="127" text-anchor="middle" class="" font-size="23" font-weight="650">+2</text>
 <rect x="152.28" y="144" width="55.44" height="8" rx="4" class="off"/><rect x="152.28" y="144" width="6.16" height="8" rx="4" fill="url(#older)"/>
 <text x="180" y="182" text-anchor="middle" class="muted" font-size="18" font-weight="500">09:06</text>
-<text x="252" y="89" text-anchor="middle" class="muted" font-size="17" font-weight="560">12/29</text>
-<text x="252" y="127" text-anchor="middle" class="" font-size="23" font-weight="650">+3</text>
-<rect x="224.28" y="144" width="55.44" height="8" rx="4" class="off"/><rect x="224.28" y="144" width="9.24" height="8" rx="4" fill="url(#older)"/>
+<text x="252" y="89" text-anchor="middle" class="muted" font-size="17" font-weight="560">12/30</text>
+<text x="252" y="127" text-anchor="middle" class="" font-size="23" font-weight="650">+2</text>
+<rect x="224.28" y="144" width="55.44" height="8" rx="4" class="off"/><rect x="224.28" y="144" width="6.16" height="8" rx="4" fill="url(#older)"/>
 <text x="252" y="182" text-anchor="middle" class="muted" font-size="18" font-weight="500">09:06</text>
-<text x="324" y="89" text-anchor="middle" class="muted" font-size="17" font-weight="560">12/28</text>
+<text x="324" y="89" text-anchor="middle" class="muted" font-size="17" font-weight="560">12/29</text>
 <text x="324" y="127" text-anchor="middle" class="" font-size="23" font-weight="650">+3</text>
 <rect x="296.28" y="144" width="55.44" height="8" rx="4" class="off"/><rect x="296.28" y="144" width="9.24" height="8" rx="4" fill="url(#older)"/>
-<text x="324" y="182" text-anchor="middle" class="muted" font-size="18" font-weight="500">09:07</text>
-<text x="396" y="89" text-anchor="middle" class="muted" font-size="17" font-weight="560">12/27</text>
+<text x="324" y="182" text-anchor="middle" class="muted" font-size="18" font-weight="500">09:06</text>
+<text x="396" y="89" text-anchor="middle" class="muted" font-size="17" font-weight="560">12/28</text>
 <text x="396" y="127" text-anchor="middle" class="" font-size="23" font-weight="650">+3</text>
 <rect x="368.28" y="144" width="55.44" height="8" rx="4" class="off"/><rect x="368.28" y="144" width="9.24" height="8" rx="4" fill="url(#older)"/>
 <text x="396" y="182" text-anchor="middle" class="muted" font-size="18" font-weight="500">09:07</text>
-<text x="468" y="89" text-anchor="middle" class="muted" font-size="17" font-weight="560">12/26</text>
-<text x="468" y="127" text-anchor="middle" class="" font-size="23" font-weight="650">+4</text>
-<rect x="440.28" y="144" width="55.44" height="8" rx="4" class="off"/><rect x="440.28" y="144" width="12.32" height="8" rx="4" fill="url(#older)"/>
-<text x="468" y="182" text-anchor="middle" class="muted" font-size="18" font-weight="500">11:37</text>
+<text x="468" y="89" text-anchor="middle" class="muted" font-size="17" font-weight="560">12/27</text>
+<text x="468" y="127" text-anchor="middle" class="" font-size="23" font-weight="650">+3</text>
+<rect x="440.28" y="144" width="55.44" height="8" rx="4" class="off"/><rect x="440.28" y="144" width="9.24" height="8" rx="4" fill="url(#older)"/>
+<text x="468" y="182" text-anchor="middle" class="muted" font-size="18" font-weight="500">09:07</text>
 </svg>
